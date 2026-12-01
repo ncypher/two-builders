@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TWO BUILDERS · Tom Harwood &amp; Dustin Stamper</title>
+<meta name="description" content="A short film about two builders turning more than 150 QuickBase experiments into one software: 48 projects, 28,385 ticket hours, counted not claimed.">
+<meta property="og:title" content="TWO BUILDERS: one software, counted not claimed">
+<meta property="og:description" content="Tom Harwood &amp; Dustin Stamper at KW Corporation: 156 apps, 5 systems, 48 projects, 28,385 ticket hours.">
+<meta property="og:image" content="og.jpg">
+<meta property="og:type" content="video.other">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { --bg:#0f0c09; --panel:#17130f; --ink:#f1e9dc; --muted:#a89a86; --dim:#6f6455; --teal:#4fd1c5; --amber:#f2a541; --gold:#e8c35a; --line:#2a231b; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 56px 24px 80px; }
+  .kicker { font: 600 12px/1 ui-monospace, "JetBrains Mono", Menlo, monospace; letter-spacing: .28em; color: var(--muted); text-transform: uppercase; }
+  h1 { font: 600 clamp(40px, 7vw, 76px)/1.02 Georgia, "Fraunces", serif; margin: 14px 0 6px; letter-spacing: -.01em; }
+  h1 em { color: var(--gold); font-weight: 400; }
+  .by { color: var(--muted); margin: 0 0 32px; }
+  .by b { color: var(--teal); font-weight: 600; } .by b + b { color: var(--amber); }
+  video { width: 100%; aspect-ratio: 16/9; background: #000; border: 1px solid var(--line); border-radius: 12px; display: block; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin: 36px 0; }
+  .stat { background: var(--panel); padding: 20px 18px; }
+  .stat .n { font: 600 30px/1.1 Georgia, serif; }
+  .stat .l { font: 600 11px/1.4 ui-monospace, Menlo, monospace; letter-spacing: .14em; color: var(--muted); text-transform: uppercase; margin-top: 6px; }
+  .gold { color: var(--gold); } .teal { color: var(--teal); } .amber { color: var(--amber); }
+  h2 { font: 600 24px/1.2 Georgia, serif; margin: 44px 0 10px; }
+  p { color: #d9cfbf; max-width: 70ch; }
+  ul { color: #d9cfbf; padding-left: 20px; max-width: 70ch; } li { margin: 4px 0; }
+  .note { font: 13px/1.6 ui-monospace, Menlo, monospace; color: var(--dim); border-top: 1px solid var(--line); margin-top: 48px; padding-top: 18px; }
+  a { color: var(--teal); }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="kicker">A short film · 3 minutes</div>
+  <h1>Two builders. <em>One software.</em></h1>
+  <p class="by"><b>Dustin Stamper</b> &amp; <b>Tom Harwood</b> · KW Corporation · 2022 – 2026</p>
+
+  <video controls playsinline preload="metadata" poster="poster.jpg">
+    <source src="two-builders.mp4" type="video/mp4">
+    Your browser can't play this video. <a href="two-builders.mp4">Download it</a>.
+  </video>
+
+  <div class="stats">
+    <div class="stat"><div class="n">156</div><div class="l">QuickBase apps</div></div>
+    <div class="stat"><div class="n">5</div><div class="l">Systems that came out of them</div></div>
+    <div class="stat"><div class="n teal">48</div><div class="l">Projects run through them</div></div>
+    <div class="stat"><div class="n teal">28,385</div><div class="l">Ticket hours</div></div>
+    <div class="stat"><div class="n gold">$16.4M</div><div class="l">Invoiced after entry</div></div>
+    <div class="stat"><div class="n amber">36</div><div class="l">Weeks both changed one system</div></div>
+  </div>
+
+  <h2>What it shows</h2>
+  <p>For years, Dustin built a new QuickBase app for every project. In April 2022 he consolidated them into one. Tom joined in January 2024 and started building alongside him: a string of test apps that became a warehouse system, then survey tools, then a certified ServiceNow Store app.</p>
+  <p>The film opens on every app in the company's QuickBase, drawn as noise, and then shows the five systems that came out of it: Service Manager, the W.M.S. warehouse system, KW Surveys, KWikSync, and Q2Q with the agent conductor. It ends on what ran through them.</p>
+
+  <h2>Counted, not claimed</h2>
+  <ul>
+    <li>Projects are placed by their first linked ticket, so nothing appears before it existed.</li>
+    <li>Hours count one import batch per project, so nothing is counted twice.</li>
+    <li>Money counts only invoices dated on or after a project entered the system, joined on the accounting system's own project ID.</li>
+    <li>Collaboration weeks come straight from the commit history: weeks in which both of us changed the same repository.</li>
+  </ul>
+
+  <h2>How it was made</h2>
+  <p>Every frame is drawn in code on an HTML canvas and rendered to video. Narration was generated with ElevenLabs, and the score was synthesized in code. The figures were computed from the records by AI agents working under a conductor system Tom built, then checked independently before they went on screen.</p>
+
+  <p class="note">Figures as of November 25, 2026. Customer names are withheld.</p>
+</main>
+</body>
+</html>
